@@ -3992,7 +3992,9 @@
 
   (function initGreet(){
     try{
-      const saved = localStorage.getItem("chimeName");
+      let saved = localStorage.getItem("chimeName");
+      // 旧版本可能在本机存过真实姓名，这里做一次清理，统一回默认称呼
+      if(saved && saved.indexOf("鑫鑫") >= 0){ try{ localStorage.removeItem("chimeName"); }catch(e){} saved = null; }
       if(saved) greetNameEl.textContent = saved;
       const st = localStorage.getItem("chimeTail");
       if(st) greetTailEl.textContent = st;
