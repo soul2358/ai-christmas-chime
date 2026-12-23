@@ -354,7 +354,7 @@
     <div class="greet-en">MERRY CHRISTMAS</div>
     <div class="greet-main">
       <span class="cake">🎂</span>
-      <span id="greetPre"></span><span id="greetName">鑫鑫宝贝</span><span id="greetTail">生日快乐</span>
+      <span id="greetPre"></span><span id="greetName">宝贝</span><span id="greetTail">生日快乐</span>
       <span class="cake r">🎂</span>
       <span class="spk" style="left:2%;top:-40%;width:4px;height:4px;background:#ffe9a8;box-shadow:0 0 9px #ffd76a;animation-delay:0s"></span>
       <span class="spk" style="left:14%;top:-70%;width:3px;height:3px;background:#bfeaff;box-shadow:0 0 8px #8fd7de;animation-delay:-.5s"></span>
@@ -373,7 +373,7 @@
     <div class="nm-box">
       <div class="nm-t" id="nmTitle">修改寿星与祝福</div>
       <div class="nm-l" id="nmLabel1">寿星名字</div>
-      <input class="nm-i" id="nmName" type="text" maxlength="12" placeholder="鑫鑫宝贝">
+      <input class="nm-i" id="nmName" type="text" maxlength="12" placeholder="宝贝">
       <div class="nm-l" id="nmLabel2">祝福语</div>
       <input class="nm-i" id="nmTail" type="text" maxlength="16" placeholder="生日快乐">
       <div class="nm-btns">
@@ -3046,7 +3046,7 @@
     const lib = CARD_LIB[kind];
     if(!lib || !lib.length) return;
     const nameEl = document.getElementById("greetName");
-    const nm = (nameEl && nameEl.textContent.trim()) || "鑫鑫宝贝";
+    const nm = (nameEl && nameEl.textContent.trim()) || "宝贝";
     document.getElementById("cardStage").innerHTML = lib[Math.floor(Math.random()*lib.length)](nm);
     document.getElementById("cardMask").dataset.on = "1";
   }
